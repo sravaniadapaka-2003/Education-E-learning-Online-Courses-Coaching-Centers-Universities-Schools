@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #d7dbd1;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    color: rgb(71, 24, 180);
+}
+
+form {
+    margin-top: 20px;
+    background: #c7c0c0;
+    padding: 15px;
+    display: inline-block;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 250px;
+}
+
+button {
+    background: rgb(122, 98, 177);
+    color: rgb(90, 182, 222);
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: navy;
+}
